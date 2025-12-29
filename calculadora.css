@@ -1,0 +1,136 @@
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: var(--bg-gradient);
+      font-family: 'Segoe UI', sans-serif;
+      transition: background 0.3s;
+    }
+
+    :root {
+      --bg-gradient: linear-gradient(135deg, #1f1c2c, #928dab);
+      --calc-bg: #2c2c2c;
+      --display-bg: #111;
+      --display-color: #0f0;
+      --btn-bg: #444;
+      --btn-color: #fff;
+      --history-bg: #1a1a1a;
+      --history-color: #ccc;
+    }
+
+    .light-mode {
+      --bg-gradient: linear-gradient(135deg, #f0f0f0, #dcdcdc);
+      --calc-bg: #ffffff;
+      --display-bg: #f9f9f9;
+      --display-color: #000;
+      --btn-bg: #e0e0e0;
+      --btn-color: #000;
+      --history-bg: #f5f5f5;
+      --history-color: #333;
+    }
+
+    .calculator {
+      background: var(--calc-bg);
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+      padding: 20px;
+      width: 360px;
+      display: flex;
+      flex-direction: column;
+      transition: background 0.3s;
+    }
+
+    .display {
+      background: var(--display-bg);
+      color: var(--display-color);
+      font-size: 2em;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: right;
+      margin-bottom: 20px;
+      overflow-x: auto;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 20px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 10px;
+      background: var(--btn-bg);
+      color: var(--btn-color);
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    button:hover {
+      background: #666;
+    }
+
+    .operator {
+      background: #ff9500;
+      color: #fff;
+    }
+
+    .equal {
+      grid-column: span 2;
+      background: #34c759;
+      color: #fff;
+    }
+
+    .clear {
+      background: #ff3b30;
+      color: #fff;
+    }
+
+    .history {
+      background: var(--history-bg);
+      color: var(--history-color);
+      border-radius: 10px;
+      padding: 10px;
+      max-height: 150px;
+      overflow-y: auto;
+      font-size: 0.9em;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .history h3 {
+      margin: 0 0 10px;
+      font-size: 1em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .history-entry {
+      margin-bottom: 5px;
+    }
+
+    .clear-history {
+      background: #ff3b30;
+      border: none;
+      border-radius: 5px;
+      padding: 5px 10px;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.8em;
+    }
+
+    .toggle-mode {
+      margin-top: 10px;
+      padding: 8px;
+      border-radius: 5px;
+      background: #007aff;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-size: 0.9em;
+    }
